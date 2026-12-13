@@ -1,0 +1,29 @@
+.accra {
+    background-color: rgb(192, 174, 235);
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 300px;
+    margin: auto;
+}
+
+.nairobi {
+    background-color: rgb(204, 235, 198);
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 300px;
+    margin: auto;
+}
+
+
+.london {
+    background-color: rgb(212, 182, 182);
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 300px;
+    margin: auto;
+}
+
+.container {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+}
