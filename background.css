@@ -1,0 +1,37 @@
+body{ 
+    background-image: url("assets/city.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: scroll;
+    font-family: Arial, sans-serif;
+    font-size: 16px;  
+}
+
+.background{
+    background-color: rgba(221, 210, 210, 0.5);
+    width: 70%;
+    margin:auto;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+img{
+    width: 30%;
+    height: auto;
+    display: block;
+    
+}
+
+button{
+    background-color: #020ead;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
