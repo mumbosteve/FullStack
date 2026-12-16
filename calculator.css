@@ -4,7 +4,7 @@
     width: 400px;
     margin:auto;
     background-color: #f2f2f2;
-;
+
 }
 
 button{
@@ -19,9 +19,9 @@ button{
 .answer{
     padding: 20px;
     font-size: 30px;
-    text-align: left;
+    text-align: right;
     border: 1px solid #000000;
-    background-color: #ffffff;
+    background-color: #e6e6e6;
     width: 350px;
     margin: auto;
     margin-bottom: 10px;
