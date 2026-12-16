@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        p {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            font-size: 24px;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+<body>
+    <p id="myParagraph">0</p>
+    <button onclick="increment()" id="incrementBtn">+</button>
+    <button onclick="decrement()" id="decrementBtn">-</button>
+    <button onclick="reset()" id="resetBtn">Reset</button>
+
+    <script src="counter.js"></script>
+</body>
+</html>
