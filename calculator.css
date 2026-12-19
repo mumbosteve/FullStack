@@ -19,7 +19,7 @@ button{
 .answer{
     padding: 20px;
     font-size: 30px;
-    text-align: right;
+    text-align: left;
     border: 1px solid #000000;
     background-color: #e6e6e6;
     width: 350px;
